@@ -2,6 +2,13 @@
 Changelog for package resource_retriever
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Update cmake_minimum_required version and package version (`#124 <https://github.com/ros/resource_retriever/issues/124>`_) (`#125 <https://github.com/ros/resource_retriever/issues/125>`_)
+  (cherry picked from commit b062d5f15131ac3f2f47c095cf650665e9b5bdea)
+  Co-authored-by: Alejandro Hernández Cordero <ahcorde@gmail.com>
+* Contributors: mergify[bot]
+
 3.9.3 (2026-04-09)
 ------------------
 * Removed python2 code (`#121 <https://github.com/ros/resource_retriever/issues/121>`_)
